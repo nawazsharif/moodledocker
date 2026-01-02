@@ -1,0 +1,120 @@
+# Ignore node_modules and npm logs
+node_modules/
+npm-debug.log*
+
+# Ignore Composer dependencies and logs
+vendor/
+composer.lock
+
+# Ignore Moodle data directory
+moodledata/
+# Ignore duplicate Moodle source directory if not used
+webroot/
+
+# Ignore all moodledata subdirectories (auto-generated)
+moodledata/antivirus_quarantine/
+moodledata/cache/
+moodledata/filedir/
+moodledata/lang/
+moodledata/localcache/
+moodledata/muc/
+moodledata/secret/
+moodledata/sessions/
+moodledata/temp/
+moodledata/trashdir/
+
+# Ignore config files that should not be versioned
+html/config.php
+webroot/config.php
+
+# Ignore all html and webroot subdirectories that are auto-generated or unnecessary
+html/cache/
+html/temp/
+html/trashdir/
+html/local/
+html/node_modules/
+html/vendor/
+html/.phpstorm.meta.php/
+html/.idea/
+html/.vscode/
+html/.grunt/
+html/.upgradenotes/
+html/.github/
+html/.git/
+html/.nvmrc
+html/.eslintrc
+html/.gherkin-lintrc
+html/.jshintignore
+html/.jshintrc
+html/.stylelintrc
+html/.shifter.json
+html/composer.lock
+html/npm-shrinkwrap.json
+html/coverage/
+html/behat/behat.log
+html/behat/behat_faildump.html
+
+webroot/cache/
+webroot/temp/
+webroot/trashdir/
+webroot/local/
+webroot/node_modules/
+webroot/vendor/
+webroot/.idea/
+webroot/.vscode/
+webroot/.grunt/
+webroot/.github/
+webroot/.git/
+webroot/.nvmrc
+webroot/.eslintrc
+webroot/.gherkin-lintrc
+webroot/.jshintignore
+webroot/.jshintrc
+webroot/.stylelintrc
+webroot/.shifter.json
+webroot/composer.lock
+webroot/npm-shrinkwrap.json
+webroot/coverage/
+webroot/behat/behat.log
+webroot/behat/behat_faildump.html
+
+# Ignore IDE/editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Ignore OS generated files
+.DS_Store
+Thumbs.db
+
+# Ignore log files
+*.log
+
+# Ignore Docker files
+*.pid
+
+# Ignore PHPUnit and Behat test result files
+html/behat/behat.log
+html/behat/behat_faildump.html
+webroot/behat/behat.log
+webroot/behat/behat_faildump.html
+
+# Ignore coverage reports
+coverage/
+
+# Ignore temporary files
+html/temp/
+webroot/temp/
+
+# Ignore cache
+html/cache/
+webroot/cache/
+
+# Ignore trashdir
+html/trashdir/
+webroot/trashdir/
+
+# Ignore local customizations
+html/local/
+webroot/local/
