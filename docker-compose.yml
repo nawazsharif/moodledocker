@@ -11,6 +11,11 @@ services:
       - ./webroot:/var/www/html
       - ./.docker/php.ini:/usr/local/etc/php/conf.d/moodle.ini
     environment:
+      # Moodle Version Configuration
+      - MOODLE_VERSION=5.0                    # Change this to switch versions (e.g., 4.5, 4.4, 5.0)
+      - MOODLE_DOWNLOAD_METHOD=stable         # Options: stable, git
+
+      # Database Configuration
       - MOODLE_DOCKER_DBTYPE=mysqli
       - MOODLE_DOCKER_DBHOST=db
       - MOODLE_DOCKER_DBNAME=moodle
